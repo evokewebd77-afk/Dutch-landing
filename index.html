@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DigiMarketingArt â€” AI-Powered European Growth Agency</title>
+  <meta name="description" content="Europe's most forward-thinking AI marketing agency. We craft intelligent growth systems that scale your brand across every European market."/>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+
+
+  <!-- Technical Grain overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-prog-bar" id="scroll-prog"></div>
+
+
+
+  <!-- =========================================================================
+       NAVIGATION HEADER
+       ========================================================================= -->
+  <header class="header-nav" id="header-nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#">
+        <img class="logo-img" src="https://res.cloudinary.com/didtfhfme/image/upload/v1779180783/logo_wc6s9i.png" alt="Digimarketing Art"/>
+        <span class="logo-tagline" data-i18n="logo-tagline">Digital Advertisement <em>MARKETING NETWORK</em></span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#home" data-i18n="nav-home">Home</a></li>
+        <li><a href="#services" data-i18n="nav-services">Services</a></li>
+        <li><a href="#process" data-i18n="nav-process">Process</a></li>
+        <li><a href="#hubs" data-i18n="nav-network">EU Network</a></li>
+        <li><a href="#cases" data-i18n="nav-insights">Insights</a></li>
+      </ul>
+      <div class="nav-right-actions">
+        <button class="nav-control-btn" id="sound-toggle" aria-label="Toggle Sound">
+          <div class="equalizer-icon">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </button>
+        <a href="#contact" class="nav-cta" data-i18n="nav-cta">
+          <span>Get Started</span> <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="hamburger" id="hamburger-menu" aria-label="Open Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu Portal -->
+    <div class="mobile-portal" id="mobile-portal">
+      <a href="#home" data-i18n="nav-home">Home</a>
+      <a href="#services" data-i18n="nav-services">Services</a>
+      <a href="#process" data-i18n="nav-process">Process</a>
+      <a href="#hubs" data-i18n="nav-network">EU Network</a>
+      <a href="#cases" data-i18n="nav-insights">Insights</a>
+      <a href="#contact" data-i18n="nav-contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       HERO SECTION
+       ========================================================================= -->
+  <section class="hero" id="home">
+    <!-- Video Background -->
+    <div class="hero-video-wrap">
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source src="https://res.cloudinary.com/didtfhfme/video/upload/v1782814057/AQMbuYnzxYo2ocMM56kYg_MvNJ2xllSj76HKFbcxF8c8QTaOqjED-769gJumqcWw_zN-e9vgyjpdxA9oFLsClSlsl95vQb_gxM7o8V4.mp4_ctfhmj.mp4" type="video/mp4">
+      </video>
+      <div class="hero-video-overlay"></div>
+    </div>
+
+    <!-- Interactive HTML5 Constellation Canvas -->
+    <canvas id="hero-constellation" class="hero-constellation-canvas"></canvas>
+
+    <!-- Grid Canvas Background -->
+    <div class="hero-grid-canvas"></div>
+
+    <!-- Glowing ambient blobs -->
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+
+    <!-- Floating localized coordinates representing European network hubs -->
+    <div class="floating-coord coord-1">[ LND // 51.5074Â° N ]</div>
+    <div class="floating-coord coord-2">[ PAR // 48.8566Â° N ]</div>
+    <div class="floating-coord coord-3">[ AMS // 52.3676Â° N ]</div>
+
+    <div class="container hero-centered-container">
+
+
+      <div class="hero-tech-strip">
+        <span class="highlight-strip">DIGITAL GROWTH &bull; AI AUTOMATION &bull; COMPLIANCE-READY SYSTEMS</span>
+      </div>
+
+      <h1 class="hero-title" style="margin-top: 16px;" data-i18n="hero-headline">
+        Digital Growth.<br/>
+        <span style="color: #ffb6c1;">Built Right.</span><br/>
+        Ready to Scale.
+      </h1>
+
+      <p class="hero-desc" style="font-size: 1.3rem; line-height: 1.6; color: rgba(255, 255, 255, 0.9);" data-i18n="hero-desc">
+        Empowering businesses with digital marketing, AI automation, and smart business solutions designed to attract leads, automate workflows, improve visibility, and build reliable digital systems.
+      </p>
+
+      <div class="hero-services-list">
+        <span class="hero-services-label" data-i18n="hero-serv-label">Our Core Solutions</span>
+        <div class="hero-services-tags">
+          <span data-i18n="hero-serv-1">Growth Marketing</span>
+          <span data-i18n="hero-serv-2">AI Automation</span>
+          <span data-i18n="hero-serv-3">Web Presence</span>
+          <span data-i18n="hero-serv-4">Lead Generation</span>
+          <span data-i18n="hero-serv-5">Analytics</span>
+        </div>
+      </div>
+
+
+
+      <div class="hero-ctas">
+        <a href="#contact" class="primary-btn" data-i18n="hero-cta-1">
+          <span>Book a Strategy Meeting</span>
+          <i class="fa-solid fa-arrow-up-right"></i>
+        </a>
+        <a href="#services" class="hero-btn-secondary" data-i18n="hero-cta-2">
+          <span>Explore Our Services</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+
+
+    <div class="hero-scroll-indicator">
+      <span class="scroll-dot"></span>
+      <span class="scroll-lbl" data-i18n="scroll-lbl">Scroll</span>
+    </div>
+  </section>
+
+
+
+  <!-- =========================================================================
+       ABOUT US
+       ========================================================================= -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head centered">
+        <span class="section-tag" data-i18n="about-tag">About Us</span>
+        <h2 class="section-title" data-i18n="about-title">Empowering Businesses for <em>Digital Growth</em></h2>
+      </div>
+      <div style="max-width: 800px; margin: 0 auto; text-align: center; font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary);">
+        <p style="margin-bottom: 24px;" data-i18n="about-desc-1">Digital Advertisement Marketing Network, in partnership with Evoke AI, helps businesses accelerate growth through integrated digital solutions. We combine strategy, technology, automation, and compliance-ready systems to help organizations strengthen their online presence, streamline operations, and achieve sustainable business success.</p>
+        <p data-i18n="about-desc-2">Whether you're looking to generate more leads, automate repetitive processes, or build a stronger digital foundation, we provide practical solutions tailored to your business goals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SERVICES (CAPABILITIES)
+       ========================================================================= -->
+  <section class="section sec-alt" id="services">
+    <div class="container">
+      <div class="section-head centered">
+        <span class="section-tag" data-i18n="serv-section-tag">Our Services</span>
+        <h2 class="section-title" data-i18n="serv-section-title">End-to-End Digital &amp; <em style="color: #8b0017; font-style: italic;">Compliance-Ready Solutions</em></h2>
+      </div>
+      
+      <div class="services-new-grid">
+        
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-num">01</div>
+          <div class="svc-new-body">
+            <h3 data-i18n="svc-1-title">Digital Growth</h3>
+            <p data-i18n="svc-1-desc">Drive sustainable business growth with strategic digital marketing solutions designed to increase visibility, generate qualified leads, and improve campaign performance.</p>
+            <div class="svc-inc-wrapper">
+              <strong class="svc-inc-label" data-i18n="svc-inc-label">Services Include:</strong>
+              <ul>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-1-li-1">Google Ads</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-1-li-2">Meta Ads</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-1-li-3">SEO</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-1-li-4">Social Media Marketing</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-1-li-5">Performance Campaigns</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-1-li-6">Lead Generation</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-num">02</div>
+          <div class="svc-new-body">
+            <h3 data-i18n="svc-2-title">Website &amp;<br/><span>Digital Presence</span></h3>
+            <p data-i18n="svc-2-desc">Build a professional online presence with responsive, high-performing websites that represent your brand and support business growth.</p>
+            <div class="svc-inc-wrapper">
+              <strong class="svc-inc-label" data-i18n="svc-inc-label">Services Include:</strong>
+              <ul>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-2-li-1">Business Websites</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-2-li-2">Landing Pages</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-2-li-3">Responsive Design</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-2-li-4">Brand Presentation</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-2-li-5">Website Optimization</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-2-li-6">User Experience Improvements</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-num">03</div>
+          <div class="svc-new-body">
+            <h3 data-i18n="svc-3-title">AI Automation<br/><span>&amp; Workflows</span></h3>
+            <p data-i18n="svc-3-desc">Transform repetitive business tasks into intelligent automated workflows that save time, improve efficiency, and enhance customer experiences.</p>
+            <div class="svc-inc-wrapper">
+              <strong class="svc-inc-label" data-i18n="svc-inc-label">Services Include:</strong>
+              <ul>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-3-li-1">AI Chatbots</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-3-li-2">Workflow Automation</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-3-li-3">CRM Automation</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-3-li-4">Lead Management</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-3-li-5">Process Automation</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-3-li-6">Smart Integrations</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-num">04</div>
+          <div class="svc-new-body">
+            <h3 data-i18n="svc-4-title">Analytics &amp;<br/><span>Reporting</span></h3>
+            <p data-i18n="svc-4-desc">Track business performance with meaningful insights, dashboards, and reporting that help you make informed decisions.</p>
+            <div class="svc-inc-wrapper">
+              <strong class="svc-inc-label" data-i18n="svc-inc-label">Services Include:</strong>
+              <ul>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-4-li-1">Performance Tracking</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-4-li-2">Marketing Analytics</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-4-li-3">Business Dashboards</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-4-li-4">KPI Reporting</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-4-li-5">Campaign Analysis</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-4-li-6">Growth Insights</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-num">05</div>
+          <div class="svc-new-body">
+            <h3 data-i18n="svc-5-title">Compliance-Ready<br/><span>Digital Setup</span></h3>
+            <p data-i18n="svc-5-desc">Develop secure and privacy-focused digital systems that support regulatory compliance while protecting customer data and improving business trust.</p>
+            <div class="svc-inc-wrapper">
+              <strong class="svc-inc-label" data-i18n="svc-inc-label">Services Include:</strong>
+              <ul>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-5-li-1">Privacy-Friendly Forms</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-5-li-2">Secure Data Collection</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-5-li-3">Digital Compliance Support</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-5-li-4">Customer Data Protection</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-5-li-5">Accessibility Best Practices</span></li>
+                <li><i class="fa-solid fa-check"></i><span data-i18n="svc-5-li-6">Compliance-Ready Systems</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="services-footer-text" data-i18n="serv-footer-text">We combine strategy, technology and execution to build digital systems that attract, convert and improve.</p>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       HOW WE BUILD â€” PROCESS
+       ========================================================================= -->
+  <section class="section sec-alt" id="process">
+    <div class="container">
+      <div class="section-head centered">
+        <span class="section-tag" data-i18n="build-section-tag">How We Build</span>
+        <h2 class="section-title" data-i18n="build-section-title">Your Digital <em>System</em></h2>
+        <p class="section-desc" data-i18n="build-section-desc">Every project follows a structured process with compliance considered at every stage.</p>
+      </div>
+
+      <div class="build-stages">
+        <div class="build-stage-row reveal-item">
+          <div class="build-stage-num">01</div>
+          <div class="build-stage-do">
+            <span class="build-stage-name">Discover</span>
+            <span data-i18n="build-do-1">Understand your business, audience, objectives, and growth opportunities.</span>
+          </div>
+          <div class="build-stage-out" data-i18n="build-out-1">Strategy Note</div>
+        </div>
+
+        <div class="build-stage-row reveal-item">
+          <div class="build-stage-num">02</div>
+          <div class="build-stage-do">
+            <span class="build-stage-name">Design</span>
+            <span data-i18n="build-do-2">Develop marketing strategies, automation workflows, and customer journey planning.</span>
+          </div>
+          <div class="build-stage-out" data-i18n="build-out-2">Growth Blueprint</div>
+        </div>
+
+        <div class="build-stage-row reveal-item">
+          <div class="build-stage-num">03</div>
+          <div class="build-stage-do">
+            <span class="build-stage-name">Build</span>
+            <span data-i18n="build-do-3">Create websites, automation systems, marketing campaigns, and tracking infrastructure.</span>
+          </div>
+          <div class="build-stage-out" data-i18n="build-out-3">Ready-to-Launch Setup</div>
+        </div>
+
+        <div class="build-stage-row reveal-item">
+          <div class="build-stage-num">04</div>
+          <div class="build-stage-do">
+            <span class="build-stage-name">Launch</span>
+            <span data-i18n="build-do-4">Execute campaigns, monitor performance, and activate automation systems.</span>
+          </div>
+          <div class="build-stage-out" data-i18n="build-out-4">Live Campaign System</div>
+        </div>
+
+        <div class="build-stage-row reveal-item">
+          <div class="build-stage-num">05</div>
+          <div class="build-stage-do">
+            <span class="build-stage-name">Improve</span>
+            <span data-i18n="build-do-5">Review performance, optimize campaigns, automate further, and continuously improve business growth.</span>
+          </div>
+          <div class="build-stage-out" data-i18n="build-out-5">Improvement Plan</div>
+        </div>
+      </div>
+
+      <p class="build-compliance-note" data-i18n="build-compliance">We are aware of and sensitive to the complexities of compliance ecosystems.</p>
+
+      <div class="build-framework-grid">
+        <div class="build-fw-card">
+          <span class="build-fw-label" data-i18n="build-fw-label">FRAMEWORK</span>
+          <span class="build-fw-title" data-i18n="build-fw-1-title">Data Privacy</span>
+          <span class="build-fw-desc" data-i18n="build-fw-1-desc">GDPR, US Data Privacy, Lawful Processing</span>
+        </div>
+        <div class="build-fw-card">
+          <span class="build-fw-label" data-i18n="build-fw-label">FRAMEWORK</span>
+          <span class="build-fw-title" data-i18n="build-fw-2-title">Accessibility</span>
+          <span class="build-fw-desc" data-i18n="build-fw-2-desc">UAE ADA, Accessibility (WCAG), Inclusion, Public Sector Accessibility</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       WHY CHOOSE US
+       ========================================================================= -->
+  <section class="section" id="why-choose">
+    <div class="container">
+      <div class="section-head centered">
+        <span class="section-tag" data-i18n="why-tag">Why Choose</span>
+        <h2 class="section-title" data-i18n="why-title">Digital Advertisement <em>Marketing Network</em></h2>
+      </div>
+      
+      <div class="services-new-grid">
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-body">
+            <h3 data-i18n="why-1-title">Strategy-First<br/><span>Approach</span></h3>
+            <p data-i18n="why-1-desc">Every solution begins with understanding your business objectives before implementing technology.</p>
+          </div>
+        </div>
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-body">
+            <h3 data-i18n="why-2-title">Integrated Digital<br/><span>Solutions</span></h3>
+            <p data-i18n="why-2-desc">Marketing, websites, automation, analytics, and compliance work together as one connected system.</p>
+          </div>
+        </div>
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-body">
+            <h3 data-i18n="why-3-title">AI-Powered<br/><span>Innovation</span></h3>
+            <p data-i18n="why-3-desc">Modern AI solutions streamline operations, reduce manual work, and improve customer engagement.</p>
+          </div>
+        </div>
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-body">
+            <h3 data-i18n="why-4-title">Compliance-Aware<br/><span>Systems</span></h3>
+            <p data-i18n="why-4-desc">Digital systems are built with privacy, accessibility, and compliance considerations from the beginning.</p>
+          </div>
+        </div>
+        <div class="service-new-card reveal-item">
+          <div class="svc-new-body">
+            <h3 data-i18n="why-5-title">Scalable<br/><span>Growth</span></h3>
+            <p data-i18n="why-5-desc">Solutions are designed to grow alongside your business without unnecessary complexity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       BOOK A STRATEGY MEETING
+       ========================================================================= -->
+  <section class="section" id="hubs">
+    <div class="container">
+      <div class="meeting-brand-head">
+        <span class="meeting-brand-title" style="color: var(--primary);" data-i18n="contact-custom-title">Contact Us</span>
+        <span class="meeting-brand-sub" data-i18n="contact-custom-headline">Let's Build Something <span style="color: var(--primary);">Intelligent.</span></span>
+        <p style="max-width: 600px; margin: 16px auto 0; font-size: 1.1rem; color: var(--text-muted); line-height: 1.6;" data-i18n="contact-custom-desc">Ready to scale your business with AI-powered marketing? Reach out and let's make it happen.</p>
+      </div>
+
+      <div class="meeting-grid">
+        <div class="meeting-info custom-contact-info">
+          
+          <div class="booking-intro-block">
+            <h3 style="font-family: var(--font-display); font-size: 1.6rem; color: var(--text); margin-bottom: 8px; text-transform: uppercase; font-weight: 800;">Contact Details</h3>
+            <p style="color: var(--text-muted); margin-bottom: 32px; line-height: 1.6; font-size: 1.05rem;">Get in touch with our team directly to discuss your business goals, automation opportunities, and digital strategy.</p>
+            
+            <div class="custom-contact-grid">
+              <div class="c-col">
+                <div class="c-item">
+                  <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                  <div class="c-details">
+                    <div class="c-label">Phone (English-speaking):</div>
+                    <a href="tel:+31202254558" class="c-val">+31 20 225 4558</a>
+                  </div>
+                </div>
+                <div class="c-item">
+                  <div class="c-icon"><i class="fa-regular fa-envelope"></i></div>
+                  <div class="c-details">
+                    <div class="c-label">Email:</div>
+                    <a href="mailto:info@digimarketingart.com" class="c-val">info@digimarketingart.com</a>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="c-divider"></div>
+              
+              <div class="c-col">
+                <div class="c-item">
+                  <div class="c-icon"><i class="fa-solid fa-globe"></i></div>
+                  <div class="c-details">
+                    <div class="c-label">Website:</div>
+                    <a href="https://www.digimarketingart.com" target="_blank" class="c-val">www.digimarketingart.com</a>
+                  </div>
+                </div>
+                <div class="c-item">
+                  <div class="c-icon"><i class="fa-solid fa-brain"></i></div>
+                  <div class="c-details">
+                    <div class="c-label">AI Solutions:</div>
+                    <a href="https://www.evokeaisolutions.com" target="_blank" class="c-val">www.evokeaisolutions.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="c-footer">
+              <div class="c-icon"><i class="fa-solid fa-user-group"></i></div>
+              <div class="c-footer-text">
+                Direct access to our team for <span class="c-hl">growth</span>, <span class="c-hl">automation</span> and <span class="c-hl">digital strategy.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="meeting-qr-box" style="width: 100%; height: 100%;">
+          <div class="contact-card" style="padding: 32px; width: 100%; height: 100%; max-width: none; margin: 0; box-sizing: border-box;">
+            <div class="stripe-accent"></div>
+            <h3 style="font-family: var(--font-display); font-size: 1.6rem; color: var(--text); margin-bottom: 24px; text-transform: uppercase; font-weight: 800;">Contact Us</h3>
+            <form action="#" method="POST" onsubmit="event.preventDefault();">
+              <div class="form-grid">
+                <div class="field-group">
+                  <label for="fname">First Name</label>
+                  <input type="text" id="fname" name="fname" placeholder="Jane" required>
+                </div>
+                <div class="field-group">
+                  <label for="lname">Last Name</label>
+                  <input type="text" id="lname" name="lname" placeholder="Doe" required>
+                </div>
+              </div>
+              <div class="form-grid" style="margin-bottom: 20px;">
+                <div class="field-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+                </div>
+                <div class="field-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890" required>
+                </div>
+              </div>
+              <div class="form-grid" style="margin-bottom: 20px;">
+                <div class="field-group">
+                  <label for="location">Location (City / Country)</label>
+                  <input type="text" id="location" name="location" placeholder="e.g. Amsterdam, NL" required>
+                </div>
+                <div class="field-group">
+                  <label for="service">Service of Interest</label>
+                  <select id="service" name="service" required style="cursor: pointer; appearance: auto;">
+                    <option value="" disabled selected>Select a Service</option>
+                    <option value="digital-growth">Digital Growth</option>
+                    <option value="ai-automation">AI Automation</option>
+                    <option value="compliance">Compliance-Ready Systems</option>
+                    <option value="other">Other / General Inquiry</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field-group" style="margin-bottom: 32px;">
+                <label for="msg">Message</label>
+                <textarea id="msg" name="msg" rows="3" placeholder="How can we help?" required></textarea>
+              </div>
+              <button type="submit" class="primary-btn" style="width: 100%;">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+        <div class="footer-info" style="display: flex; flex-direction: column; align-items: center;">
+          <a class="logo" href="#" style="margin-bottom:24px; justify-content: center;">
+            <img class="logo-img" src="https://res.cloudinary.com/didtfhfme/image/upload/v1779180783/logo_wc6s9i.png" alt="Logo"/>
+            <span class="footer-tagline" data-i18n="footer-tagline" style="align-items: center;">Digital Advertisement <em>MARKETING NETWORK</em></span>
+          </a>
+          <p data-i18n="footer-desc" style="margin-bottom: 24px; line-height: 1.6; color: rgba(255, 255, 255, 0.65); font-size: 1.1rem; max-width: 500px; text-align: center;">Where performance marketing meets intelligent automation.</p>
+          <div class="footer-socials" style="justify-content: center;">
+            <a href="https://www.facebook.com/people/DamnArt-Digital-Marketing-Services/61562382662176/" target="_blank" class="soc-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/company/digitaladvertisementmarketingnetwork" target="_blank" class="soc-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/digimarketingart/" target="_blank" class="soc-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@digimarketingart" target="_blank" class="soc-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Â© 2024 Digital Advertisement. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       PORTFOLIO CASE STUDY MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="case-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close Modal">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-visual">
+          <img id="modal-img" src="eu_tech_innovation.png" alt="Case Visual"/>
+          <div class="modal-visual-glow"></div>
+        </div>
+        <div class="modal-info">
+          <div class="modal-tags" id="modal-tags">
+            <span>Paris</span><span>Retail</span>
+          </div>
+          <h3 class="modal-title" id="modal-title">Galeries Lafayette</h3>
+          <h4 class="modal-subtitle" id="modal-subtitle">4.2Ã— Revenue Lift</h4>
+          
+          <p class="modal-desc" id="modal-desc">
+            Full explanation of the campaign audit parameters.
+          </p>
+
+          <div class="modal-metrics-box">
+            <h5>Campaign Metrics Audit</h5>
+            <div class="modal-metrics-grid">
+              <div class="mm-item">
+                <span class="mm-lbl">CTR INCREASE</span>
+                <span class="mm-val" id="modal-metric-ctr">+312%</span>
+              </div>
+              <div class="mm-item">
+                <span class="mm-lbl">CONVERSIONS</span>
+                <span class="mm-val" id="modal-metric-conv">+84%</span>
+              </div>
+              <div class="mm-item">
+                <span class="mm-lbl">NET VALUE GENERATED</span>
+                <span class="mm-val" id="modal-metric-value">â‚¬148k</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-action-row">
+            <a href="#contact" class="primary-btn" id="modal-cta-btn">
+              <span>Apply Model to My Brand</span> <i class="fa-solid fa-arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="floating-actions">
+    <a href="#" id="backToTop" class="float-btn btt-btn" aria-label="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+    <a href="https://wa.me/31202254558" target="_blank" class="float-btn wa-btn" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button class="lang-toggle-btn" id="lang-toggle" aria-label="Toggle Language">
+      <span class="lang-toggle-text" id="lang-toggle-text">NL</span>
+    </button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
